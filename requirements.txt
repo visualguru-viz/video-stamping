@@ -1,0 +1,14 @@
+numpy==1.26.4
+
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==2.1.2
+
+whisperx==3.1.1
+pyannote-core==5.0.0
+pyannote-metrics==3.2.1
+
+streamlit==1.32.2
+ffmpeg-python==0.2.0
+rapidfuzz==3.6.1
+pandas==2.1.4

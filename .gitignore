@@ -1,0 +1,6 @@
+.venv
+venv/
+backend/.venv
+temp/audio.wav
+temp/input_video.mp4
+backend/__pycache__/
